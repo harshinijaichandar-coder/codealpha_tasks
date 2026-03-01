@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Ultra The Art Nexus</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ===== TOP BAR ===== -->
+    <div class="top-bar">
+        <h1>The Art Nexus</h1>
+        <button class="theme-toggle" onclick="toggleTheme()">☀</button>
+    </div>
+
+    <!-- ===== FILTER BUTTONS ===== -->
+    <div class="filters">
+
+        <button class="active" onclick="displayImages()">All</button>
+
+        <button onclick="filterImages(event,'fantasy')">Fantasy</button>
+        <button onclick="filterImages(event,'scientific')">Scientific</button>
+        <button onclick="filterImages(event,'horror')">Horror</button>
+        <button onclick="filterImages(event,'cute')">Cute</button>
+        <button onclick="filterImages(event,'royal')">Royal</button>
+        <button onclick="filterImages(event,'warrior')">Warrior</button>
+        <button onclick="filterImages(event,'historical')">Historical</button>
+        <button onclick="filterImages(event,'documentary')">Documentary</button>
+        <button onclick="filterImages(event,'mystery')">Mystery</button>
+        <button onclick="filterImages(event,'music')">Music</button>
+        <button onclick="filterImages(event,'western')">Western</button>
+        <button onclick="filterImages(event,'war')">War</button>
+        <button onclick="filterImages(event,'thriller')">Thriller</button>
+
+    </div>
+
+    <!-- ===== GALLERY GRID ===== -->
+    <div id="gallery" class="gallery"></div>
+
+    <!-- ===== LIGHTBOX ===== -->
+    <div id="lightbox" class="lightbox">
+
+        <span class="close" onclick="closeLightbox()">✖</span>
+
+        <button class="prev" onclick="changeImage(-1)">❮</button>
+
+        <img id="lightbox-img">
+
+        <button class="next" onclick="changeImage(1)">❯</button>
+
+    </div>
+
+    <!-- ===== JAVASCRIPT ===== -->
+    <script src="script.js"></script>
+
+</body>
+</html>
